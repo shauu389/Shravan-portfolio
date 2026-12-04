@@ -34,7 +34,7 @@ export default function Hero() {
             transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
           >
             <Image
-              src="/DSCN3105.jpg"
+              src="/shravan-profile.jpg"
               alt="Shravan portrait"
               width={220}
               height={220}
