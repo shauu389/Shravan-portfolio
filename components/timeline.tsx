@@ -13,25 +13,25 @@ type Entry = {
 
 const entries: Entry[] = [
   {
-    title: "12th Grade",
-    org: "A.G. High School, Dapoli",
-    period: "Completed",
-    description: "Completed 12th standard with 60%.",
-    type: "education",
-  },
-  {
-    title: "B.Tech Engineering (Final Year)",
-    org: "Gharda Institute of Technology",
-    period: "Present",
-    description: "Currently in my final year of engineering with a strong focus on data analytics.",
-    type: "education",
-  },
-  {
-    title: "Work Experience",
-    org: "Crystal Findings",
-    period: "1 — 3 months",
-    description: "Worked with crystalfindings.com, gaining hands-on professional experience.",
+    title: "Software Engineering Intern",
+    org: "Tech Co.",
+    period: "Summer 2024",
+    description: "Built internal dashboards and automated CI pipelines.",
     type: "work",
+  },
+  {
+    title: "B.Tech in Computer Science",
+    org: "University",
+    period: "2021 — 2025",
+    description: "Specialized in AI/ML and full‑stack development.",
+    type: "education",
+  },
+  {
+    title: "Hackathon Winner",
+    org: "AI Challenge",
+    period: "2023",
+    description: "Built an ML tool for rapid model evaluation.",
+    type: "award",
   },
 ]
 
@@ -45,7 +45,7 @@ export default function Timeline() {
   return (
     <section className="mx-auto max-w-6xl px-4 py-16 md:py-20">
       <h2 className="font-serif text-3xl font-semibold">Experience & Education</h2>
-      <p className="mt-2 text-muted-foreground">My education and work experience so far.</p>
+      <p className="mt-2 text-muted-foreground">A few milestones from my journey.</p>
 
       <div className="mt-10 relative">
         <div className="absolute left-4 top-0 bottom-0 w-px bg-border md:left-1/2" aria-hidden />
@@ -57,40 +57,49 @@ export default function Timeline() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.4 }}
               transition={{ duration: 0.4, delay: i * 0.05 }}
-              className="relative md:grid md:grid-cols-2 md:items-center"
+              className={`relative md:grid md:grid-cols-2 md:items-center`}
             >
+              <div
+                className={`pl-10 pr-4 md:pr-8 md:pl-0 md:text-right ${i % 2 === 0 ? "md:col-start-1" : "md:col-start-1 md:invisible md:h-0"}`}
+              >
+                <div className="md:visible md:h-auto">
+                  <Badge type={e.type} />
+                  <h3 className="mt-2 font-medium">{e.title}</h3>
+                  <p className="text-sm text-muted-foreground">
+                    {e.org} • {e.period}
+                  </p>
+                  <p className="mt-2 text-sm text-muted-foreground">{e.description}</p>
+                </div>
+              </div>
+
               <div
                 className="absolute left-0 top-2 h-3 w-3 rounded-full bg-primary shadow-[0_0_0_4px_hsl(var(--color-primary)/.2)] md:left-1/2 md:-translate-x-1/2"
                 aria-hidden
               />
 
-              <div
-                className={`pl-10 pr-4 md:pl-0 ${
-                  i % 2 === 0
-                    ? "md:col-start-1 md:pr-8 md:text-right"
-                    : "md:col-start-2 md:pl-8"
-                }`}
-              >
-                <EntryContent entry={e} />
+              <div className={`pl-10 pr-4 md:pl-8 ${i % 2 === 0 ? "md:col-start-2" : "md:col-start-2 md:-mt-0"}`}>
+                <div className="md:hidden">
+                  <Badge type={e.type} />
+                  <h3 className="mt-2 font-medium">{e.title}</h3>
+                  <p className="text-sm text-muted-foreground">
+                    {e.org} • {e.period}
+                  </p>
+                  <p className="mt-2 text-sm text-muted-foreground">{e.description}</p>
+                </div>
+                <div className="hidden md:block">
+                  <Badge type={e.type} />
+                  <h3 className="mt-2 font-medium">{e.title}</h3>
+                  <p className="text-sm text-muted-foreground">
+                    {e.org} • {e.period}
+                  </p>
+                  <p className="mt-2 text-sm text-muted-foreground">{e.description}</p>
+                </div>
               </div>
             </motion.div>
           ))}
         </div>
       </div>
     </section>
-  )
-}
-
-function EntryContent({ entry }: { entry: Entry }) {
-  return (
-    <>
-      <Badge type={entry.type} />
-      <h3 className="mt-2 font-medium">{entry.title}</h3>
-      <p className="text-sm text-muted-foreground">
-        {entry.org} • {entry.period}
-      </p>
-      <p className="mt-2 text-sm text-muted-foreground">{entry.description}</p>
-    </>
   )
 }
 

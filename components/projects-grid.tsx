@@ -16,30 +16,32 @@ type Project = {
 
 const projects: Project[] = [
   {
-    title: "AI Chat Assistant",
-    description: "Conversational AI assistant that helps users with queries using modern LLMs and smart context handling.",
-    image: "/ai-chat-assistant.jpg",
+    title: "E-Complaint Box",
+    description: "Digital channel for submitting and tracking complaints with a clear workflow.",
+    image: "/placeholder.svg",
     github: "#",
     demo: "#",
   },
   {
     title: "Hospital Management System",
-    description: "End-to-end hospital management system for handling patients, staff, appointments, and medical records.",
-    image: "/realtime-dashboard.jpg",
+    description: "Centralized system for patients, appointments, and hospital operations.",
+    image: "/placeholder.svg",
     github: "#",
     demo: "#",
   },
   {
     title: "Pitch Nest",
-    description: "Platform to create, organize, and share startup or product pitches in a clean, structured way.",
-    image: "/docs-site.jpg",
+    description: "Space to craft, share, and refine pitches with structured feedback.",
+    image: "/placeholder.svg",
+    github: "#",
     demo: "#",
   },
   {
-    title: "Portfolio Generator",
-    description: "Tool that quickly generates modern developer portfolios with clean layouts and best practices baked in.",
-    image: "/portfolio-generator.png",
+    title: "Resume Analyzer",
+    description: "Tool to parse resumes and surface skills, experience, and fit insights.",
+    image: "/placeholder.svg",
     github: "#",
+    demo: "#",
   },
 ]
 
@@ -53,7 +55,7 @@ export default function ProjectsGrid() {
         </p>
       </div>
 
-      <div className="grid gap-6 sm:grid-cols-2">
+      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {projects.map((p, i) => (
           <motion.article
             key={p.title}
