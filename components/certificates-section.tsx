@@ -61,6 +61,13 @@ const certificates: Certificate[] = [
     previewUrl: "/certificates/introduction-to-data-analytics.pdf",
     description: "Completed an introduction to data analytics course covering core analytics concepts.",
   },
+  {
+    title: "Data Science and Machine Learning Internship",
+    issuer: "Internship",
+    period: "2026",
+    previewUrl: "/certificates/data-science-machine-learning-internship.pdf",
+    description: "Completed a data science and machine learning internship covering Python, data analysis, and ML fundamentals.",
+  },
 ]
 
 export default function CertificatesSection() {

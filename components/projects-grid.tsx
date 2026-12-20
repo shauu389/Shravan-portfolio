@@ -4,43 +4,38 @@ import { motion } from "framer-motion"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import Image from "next/image"
-import { Github, ExternalLink } from "lucide-react"
+import { ExternalLink } from "lucide-react"
 
 type Project = {
   title: string
   description: string
   image: string
-  github?: string
-  demo?: string
+  demo: string
 }
 
 const projects: Project[] = [
   {
-    title: "E-Complaint Box",
-    description: "Digital channel for submitting and tracking complaints with a clear workflow.",
-    image: "/placeholder.svg",
-    github: "#",
+    title: "AI Chat Assistant",
+    description: "Conversational AI assistant that helps users with queries using modern LLMs and smart context handling.",
+    image: "/ai-chat-assistant.jpg",
     demo: "#",
   },
   {
     title: "Hospital Management System",
-    description: "Centralized system for patients, appointments, and hospital operations.",
-    image: "/placeholder.svg",
-    github: "#",
+    description: "End-to-end hospital management system for handling patients, staff, appointments, and medical records.",
+    image: "/realtime-dashboard.jpg",
     demo: "#",
   },
   {
     title: "Pitch Nest",
-    description: "Space to craft, share, and refine pitches with structured feedback.",
-    image: "/placeholder.svg",
-    github: "#",
+    description: "Platform to create, organize, and share startup or product pitches in a clean, structured way.",
+    image: "/docs-site.jpg",
     demo: "#",
   },
   {
-    title: "Resume Analyzer",
-    description: "Tool to parse resumes and surface skills, experience, and fit insights.",
-    image: "/placeholder.svg",
-    github: "#",
+    title: "Portfolio Generator",
+    description: "Tool that quickly generates modern developer portfolios with clean layouts and best practices baked in.",
+    image: "/portfolio-generator.png",
     demo: "#",
   },
 ]
@@ -55,7 +50,7 @@ export default function ProjectsGrid() {
         </p>
       </div>
 
-      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-6 sm:grid-cols-2">
         {projects.map((p, i) => (
           <motion.article
             key={p.title}
@@ -80,22 +75,12 @@ export default function ProjectsGrid() {
               <CardContent>
                 <p className="text-sm text-muted-foreground">{p.description}</p>
                 <div className="mt-4 flex items-center gap-2">
-                  {p.github && (
-                    <Button variant="outline" size="sm" asChild>
-                      <a href={p.github} aria-label={`${p.title} GitHub`}>
-                        <Github className="mr-2 h-4 w-4" />
-                        Code
-                      </a>
-                    </Button>
-                  )}
-                  {p.demo && (
-                    <Button size="sm" className="bg-primary text-primary-foreground hover:bg-primary/90" asChild>
-                      <a href={p.demo} aria-label={`${p.title} demo`}>
-                        <ExternalLink className="mr-2 h-4 w-4" />
-                        Live
-                      </a>
-                    </Button>
-                  )}
+                  <Button size="sm" className="bg-primary text-primary-foreground hover:bg-primary/90" asChild>
+                    <a href={p.demo} aria-label={`${p.title} demo`}>
+                      <ExternalLink className="mr-2 h-4 w-4" />
+                      Live
+                    </a>
+                  </Button>
                 </div>
               </CardContent>
             </Card>

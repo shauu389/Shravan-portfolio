@@ -18,33 +18,25 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
-  title: "Shravan | AI & Web Developer",
-  description: "Portfolio of Shravan — a passionate AI & Web Developer. Projects, experience, and contact information.",
-  keywords: [
-    "Shravan",
-    "AI",
-    "Web Developer",
-    "React",
-    "Node.js",
-    "Python",
-    "MongoDB",
-    "Machine Learning",
-    "Portfolio",
-  ],
+  title: "Shravan | AIML Engineer & Data Analyst",
+  description:
+    "Portfolio of Shravan — AIML Engineer & Data Analyst. Projects, experience, and contact information.",
   authors: [{ name: "Shravan" }],
   creator: "Shravan",
   metadataBase: new URL("https://example.com"),
   openGraph: {
-    title: "Shravan | AI & Web Developer",
-    description: "Explore projects, experience, and contact details of Shravan — AI & Web Developer.",
+    title: "Shravan | AIML Engineer & Data Analyst",
+    description:
+      "Explore projects, experience, and contact details of Shravan — AIML Engineer & Data Analyst.",
     url: "https://example.com",
     siteName: "Shravan Portfolio",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shravan | AI & Web Developer",
-    description: "Explore projects, experience, and contact details of Shravan — AI & Web Developer.",
+    title: "Shravan | AIML Engineer & Data Analyst",
+    description:
+      "Explore projects, experience, and contact details of Shravan — AIML Engineer & Data Analyst.",
   },
   generator: "v0.app",
 }

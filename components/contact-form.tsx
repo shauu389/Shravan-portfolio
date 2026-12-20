@@ -68,23 +68,27 @@ export default function ContactForm() {
 
         <div className="space-y-4">
           <p className="text-sm text-muted-foreground">Prefer email or socials? Reach me here:</p>
-          <div className="flex items-center gap-3">
+          <div className="relative z-10 flex items-center gap-3">
             <a
-              href="https://github.com/"
+              href="https://github.com/shauu389"
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label="GitHub"
               className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border bg-muted/20 text-muted-foreground transition-all hover:text-primary hover:shadow-[0_0_0_4px_hsl(var(--color-primary)/.2)]"
             >
               <Github className="h-5 w-5" />
             </a>
             <a
-              href="https://www.linkedin.com/"
+              href="https://www.linkedin.com/in/shravan-sakpal-9b06a9322"
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label="LinkedIn"
               className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border bg-muted/20 text-muted-foreground transition-all hover:text-primary hover:shadow-[0_0_0_4px_hsl(var(--color-primary)/.2)]"
             >
               <Linkedin className="h-5 w-5" />
             </a>
             <a
-              href="mailto:hello@example.com"
+              href="mailto:shravansakpal40@gmail.com"
               aria-label="Email"
               className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border bg-muted/20 text-muted-foreground transition-all hover:text-primary hover:shadow-[0_0_0_4px_hsl(var(--color-primary)/.2)]"
             >
